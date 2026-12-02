@@ -8,7 +8,7 @@ Simplify logging of timings of selected parts of an application.
     :target: https://pypi.org/project/timing
     :alt: package version from PyPI
 
-.. image:: https://github.com/mbdevpl/timing/actions/workflows/python.yml/badge.svg?branch=main
+.. image:: https://github.com/mbdevpl/timing/actions/workflows/test.yml/badge.svg?branch=main
     :target: https://github.com/mbdevpl/timing/actions
     :alt: build status from GitHub
 
