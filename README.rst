@@ -40,7 +40,7 @@ Recommended initialization is as follows.
     _TIME = timing.get_timing_group(__name__)  # type: timing.TimingGroup
 
 
-This follows the conventions of :python:`logging` module.
+This follows the conventions of ``logging`` module.
 
 .. code:: python
 
@@ -48,15 +48,15 @@ This follows the conventions of :python:`logging` module.
 
     _LOG = logging.getLogger(__name__)
 
-Any name can be used instead of :python:`__name__`.
-However, if names of format :python:`module.sub.sub_sub` are used, this will create a timing
+Any name can be used instead of ``__name__``.
+However, if names of format ``module.sub.sub_sub`` are used, this will create a timing
 hierarchy where each timing data is stored in its proper location and can be queried easier.
 
-The resulting :python:`_TIME` object is used to create individual timers,
+The resulting ``_TIME`` object is used to create individual timers,
 and will handle storing results in cache, which later can be used to obtain timing statistics.
 
-You can obtain the timer object directly via :python:`start(name)` method.
-You'll need to manually call :python:`stop()` in this case.
+You can obtain the timer object directly via ``start(name)`` method.
+You'll need to manually call ``stop()`` in this case.
 
 .. code:: python
 
@@ -66,8 +66,8 @@ You'll need to manually call :python:`stop()` in this case.
    timer.stop()
 
 
-You can also obtain the timer object indirectly via :python:`measure(name)` context manager.
-The context manager will take care of calling :python:`stop()` at the end.
+You can also obtain the timer object indirectly via ``measure(name)`` context manager.
+The context manager will take care of calling ``stop()`` at the end.
 
 .. code:: python
 
@@ -77,10 +77,10 @@ The context manager will take care of calling :python:`stop()` at the end.
 
 
 And if you want to time many repetitions of the same action (e.g. for statistical significance)
-you can use :python:`measure_many(name[, samples][, threshold])` generator.
+you can use ``measure_many(name[, samples][, threshold])`` generator.
 
-You can decide how many times you want to measure via :python:`samples` parameter
-and how many seconds at most you want to spend on measurements via :python:`threshold` parameter
+You can decide how many times you want to measure via ``samples`` parameter
+and how many seconds at most you want to spend on measurements via ``threshold`` parameter
 
 .. code:: python
 
@@ -97,7 +97,7 @@ and how many seconds at most you want to spend on measurements via :python:`thre
         more_tomatoes()
 
 
-Also, you can use :python:`measure` and :python:`measure(name)` as decorator.
+Also, you can use ``measure`` and ``measure(name)`` as decorator.
 In this scenario you cannot access the timings directly, but the results will be stored
 in the timing group object, as well as in the global cache unless you configure the timing
 to not use the cache.
@@ -121,7 +121,7 @@ to not use the cache.
         spam()
 
 
-Then, after calling each function the results can be accessed through :python:`summary` property.
+Then, after calling each function the results can be accessed through ``summary`` property.
 
 .. code:: python
 
@@ -133,9 +133,9 @@ Then, after calling each function the results can be accessed through :python:`s
     assert _TIME.summary['the_best_recipe']['samples'] == 2
 
 
-The :python:`summary` property is dynamically computed on first access. Subsequent accesses
+The ``summary`` property is dynamically computed on first access. Subsequent accesses
 will not recompute the values, so if you need to access the updated results,
-call the :python:`summarize()` method.
+call the ``summarize()`` method.
 
 .. code:: python
 
