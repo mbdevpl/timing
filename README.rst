@@ -158,7 +158,7 @@ See these examples in action in `<examples.ipynb>`_ notebook.
 Requirements
 ============
 
-Python version 3.11 or later.
+Python version 3.13 or later.
 
 Dependencies are listed in `<pyproject.toml>`_.
 
