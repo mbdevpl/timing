@@ -1,7 +1,3 @@
-.. role:: python(code)
-    :language: python
-
-
 ======
 timing
 ======
@@ -12,7 +8,7 @@ Simplify logging of timings of selected parts of an application.
     :target: https://pypi.org/project/timing
     :alt: package version from PyPI
 
-.. image:: https://github.com/mbdevpl/timing/actions/workflows/python.yml/badge.svg?branch=main
+.. image:: https://github.com/mbdevpl/timing/actions/workflows/test.yml/badge.svg?branch=main
     :target: https://github.com/mbdevpl/timing/actions
     :alt: build status from GitHub
 
@@ -162,10 +158,8 @@ See these examples in action in `<examples.ipynb>`_ notebook.
 Requirements
 ============
 
-Python version 3.11 or later.
+Python version 3.13 or later.
 
-Python libraries as specified in `<requirements.txt>`_.
-
-Building and running tests additionally requires packages listed in `<requirements_test.txt>`_.
+Dependencies are listed in `<pyproject.toml>`_.
 
 Tested on Linux, macOS and Windows.

@@ -1,7 +1,5 @@
-include requirements.txt
 include LICENSE
 include NOTICE
 include ./*/py.typed
 
-include requirements_test.txt
 recursive-include ./test __init__.py
