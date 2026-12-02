@@ -23,8 +23,7 @@ flake518 = [
 ]
 mypy = [
     {include-group = 'test'},
-    'mypy~=2.4',
-    'types-setuptools>=67.4'
+    'mypy~=2.4'
 ]
 publish = [
     'build~=1.6',
