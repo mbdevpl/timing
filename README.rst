@@ -1,7 +1,3 @@
-.. role:: python(code)
-    :language: python
-
-
 ======
 timing
 ======
