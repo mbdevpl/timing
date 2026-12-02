@@ -26,7 +26,7 @@ class Package(boilerplates.setup.Package):
         'Topic :: System :: Benchmark',
         'Topic :: System :: Logging',
         'Typing :: Typed']
-    keywords = ['timing', 'timer', 'time measurement', 'profiling', 'reproducibility']
+    install_requires = []
 
 
 if __name__ == '__main__':
